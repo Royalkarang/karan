@@ -1,0 +1,159 @@
+{
+  "profile": {
+    "name": "Karan Singh",
+    "firstName": "Karan",
+    "lastName": "Singh",
+    "role": "React Developer",
+    "headline": ["I build fast, scalable", "React applications."],
+    "status": "Open to React / Frontend roles",
+    "location": "Sector-68, Noida, UP, 201307",
+    "shortLocation": "Noida, India",
+    "summary": "React.js developer with 2.5+ years of experience shipping production web apps — from PWAs with NFC interactions to e-commerce platforms with Stripe payments. I care about reusable components, clean state management, and performance.",
+    "email": "Karansingh0948@gmail.com",
+    "phone": "+91 8210908589",
+    "github": "https://www.github.com/Royalkarang",
+    "linkedin": "https://linkedin.com/in/karansingh0948",
+    "stats": [
+      { "value": "2.5+", "label": "Years experience" },
+      { "value": "10+", "label": "Live projects" },
+      { "value": "3", "label": "Companies" }
+    ],
+    "jobStart": "September 2023",
+    "contactBlurb": "I'm currently open to new React and frontend opportunities. If you have a project or a role in mind, my inbox is always open."
+  },
+  "experience": [
+    {
+      "id": "holmium",
+      "company": "Holmium Technology Pvt. Ltd.",
+      "role": "React Developer",
+      "type": "Product-based technology company",
+      "start": "Feb 2026",
+      "end": "Present",
+      "current": true,
+      "points": [
+        "Developing and maintaining product features using React.js and modern JavaScript.",
+        "Collaborating with product and backend teams to enhance UI performance and user experience."
+      ]
+    },
+    {
+      "id": "yesitlabs",
+      "company": "YES IT Labs Pvt. Ltd.",
+      "role": "React Developer",
+      "type": "Software development & IT services company",
+      "start": "Nov 2024",
+      "end": "Jan 2026",
+      "current": false,
+      "points": [
+        "Built scalable front-end applications using React.js, JavaScript (ES6+), and Tailwind CSS.",
+        "Integrated REST APIs and managed state with Redux and Context API; optimized component rendering."
+      ]
+    },
+    {
+      "id": "svaak",
+      "company": "Svaak Software Technologies Pvt. Ltd.",
+      "role": "Frontend Developer",
+      "type": "IT solutions & web applications · 1.2 years",
+      "start": "Sep 2023",
+      "end": "Oct 2024",
+      "current": false,
+      "points": [
+        "Built scalable front-end features with React.js and Tailwind CSS.",
+        "Improved code structure, maintained cross-browser compatibility, and sped up the app with memoization techniques."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "mca",
+      "title": "MCA — Software Engineering",
+      "place": "R.D Engineering College (A.K.T. University)",
+      "period": "Sep 2022 — Aug 2024",
+      "kind": "degree"
+    },
+    {
+      "id": "bca",
+      "title": "BCA — Software Engineering",
+      "place": "Radha Govind College (C.C.S. University)",
+      "period": "Sep 2019 — Aug 2022",
+      "kind": "degree"
+    },
+    {
+      "id": "mern",
+      "title": "MERN Stack Bootcamp",
+      "place": "QSpider, Noida",
+      "period": "Apr 2024 — Nov 2024",
+      "kind": "certification"
+    }
+  ],
+  "projects": {
+    "note": "10+ live production projects delivered overall, with a consistent focus on performance, scalability, and user experience.",
+    "items": [
+      {
+        "id": "slow-doggies",
+        "title": "Slow-Doggies",
+        "period": "Sep 2025 — Jan 2026",
+        "url": "https://slodoggies.vercel.app",
+        "description": "Two-panel, Instagram-style platform for pet owners and businesses, with separate flows for each. Integrated Stripe for secure service purchases and subscriptions.",
+        "tags": ["React.js", "Stripe", "Responsive UI"]
+      },
+      {
+        "id": "nfc-media",
+        "title": "NFC Media (PWA)",
+        "period": "Feb 2025 — Jul 2025",
+        "url": "https://pwa.tagis.fi",
+        "description": "Progressive web app with NFC-based interactions and real-time rewards via REST APIs. Focused on reusable components and close collaboration with designers.",
+        "tags": ["React.js", "Redux", "PWA", "NFC"]
+      },
+      {
+        "id": "worldclass-foods",
+        "title": "Worldclass Gourmet Foods",
+        "period": "Apr 2024 — Jun 2024",
+        "url": "https://worldclassfoods.in",
+        "description": "E-commerce storefront with dynamic product listings, category filtering, and search for a seamless shopping experience, tuned for performance.",
+        "tags": ["React.js", "E-commerce", "Search & filters"]
+      }
+    ]
+  },
+  "skills": [
+    {
+      "group": "Frontend",
+      "items": [
+        { "name": "React.js", "core": true },
+        { "name": "JavaScript (ES6+)", "core": true },
+        { "name": "Redux", "core": false },
+        { "name": "Context API", "core": false },
+        { "name": "React Router", "core": false },
+        { "name": "Tailwind CSS", "core": false },
+        { "name": "MUI", "core": false },
+        { "name": "Bootstrap", "core": false },
+        { "name": "HTML5", "core": false },
+        { "name": "CSS3", "core": false }
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        { "name": "Node.js", "core": false },
+        { "name": "Express.js", "core": false },
+        { "name": "Firebase", "core": false }
+      ]
+    },
+    {
+      "group": "Cloud & Deployment",
+      "items": [
+        { "name": "Vercel", "core": false },
+        { "name": "Netlify", "core": false },
+        { "name": "AWS S3", "core": false },
+        { "name": "AWS EC2", "core": false }
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        { "name": "GitHub", "core": false },
+        { "name": "Chrome DevTools", "core": false },
+        { "name": "Figma", "core": false }
+      ]
+    }
+  ]
+}
